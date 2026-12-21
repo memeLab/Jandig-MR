@@ -1,0 +1,13 @@
+{
+  "enabledPlugins": {
+    "memelab@memelab": true
+  },
+  "extraKnownMarketplaces": {
+    "memelab": {
+      "source": {
+        "source": "github",
+        "repo": "vjpixel/memelab"
+      }
+    }
+  }
+}
